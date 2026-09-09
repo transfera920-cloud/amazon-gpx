@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amazon-gpx.ai.studio/sitemap.xml
