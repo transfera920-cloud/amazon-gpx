@@ -17,9 +17,13 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
           <div className="text-center md:text-left">
             <div className="flex items-center justify-center md:justify-start gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-              <span className="text-base font-semibold text-white">
+              <a
+                href="https://amazon-hike.com/"
+                className="text-base font-semibold text-white hover:text-emerald-300 transition-colors"
+                aria-label="前往亞馬遜國家山岳協會官方網站"
+              >
                 亞馬遜國家山岳協會
-              </span>
+              </a>
             </div>
             <p className="mt-1 text-sm text-slate-400 max-w-md">
               GPX 教學資源超連結整理頁。推廣離線地圖、登山導航與航跡紀錄技能，協助山友安全徜徉山林。

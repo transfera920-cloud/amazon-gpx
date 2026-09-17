@@ -67,12 +67,12 @@ export const Hero: React.FC<HeroProps> = ({ categories = GPX_CATEGORIES }) => {
         {/* Organization Tag */}
         <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/90 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-medium mb-6">
           <Compass className="w-4 h-4" />
-          <span>亞馬遜國家山岳協會｜戶外安全與登山導航</span>
+          <span>亞馬遜國家山岳協會｜第13章</span>
         </div>
 
         {/* Single H1 Title for the site */}
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight sm:leading-tight">
-          GPX 教學匯整
+          第13章：GPX 教學匯整
         </h1>
 
         {/* Subtitle */}

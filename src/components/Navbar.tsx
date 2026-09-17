@@ -20,9 +20,9 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center justify-between h-16">
           {/* Logo & Association Name */}
           <a
-            href="#"
+            href="https://amazon-hike.com/"
             className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-emerald-400 rounded-lg p-1"
-            aria-label="回首頁 - 亞馬遜國家山岳協會"
+            aria-label="前往亞馬遜國家山岳協會官方網站"
           >
             {/* Local Mountain Peak SVG */}
             <div className="w-9 h-9 rounded-lg bg-emerald-950/80 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:border-emerald-400 transition-colors">
@@ -45,7 +45,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 亞馬遜國家山岳協會
               </div>
               <div className="text-sm sm:text-base font-semibold text-white group-hover:text-emerald-300 transition-colors">
-                GPX 教學匯整
+                第13章：GPX 教學匯整
               </div>
             </div>
           </a>
