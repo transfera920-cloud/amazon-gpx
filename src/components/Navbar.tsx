@@ -41,11 +41,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               </svg>
             </div>
             <div>
-              <div className="text-xs font-medium text-emerald-400 tracking-wider">
-                亞馬遜國家山岳協會
-              </div>
               <div className="text-sm sm:text-base font-semibold text-white group-hover:text-emerald-300 transition-colors">
-                第13章：GPX 教學匯整
+                亞馬遜國家山岳協會
               </div>
             </div>
           </a>

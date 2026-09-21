@@ -8,6 +8,10 @@ interface CategorySectionProps {
 }
 
 export const CategorySection: React.FC<CategorySectionProps> = ({ category }) => {
+  const headingText = /[A-Za-z]$/.test(category.name)
+    ? `${category.name} 教學`
+    : `${category.name}教學`;
+
   const getCategoryIcon = (id: string) => {
     switch (id) {
       case 'hikingbook':
@@ -38,7 +42,7 @@ export const CategorySection: React.FC<CategorySectionProps> = ({ category }) =>
             id={`heading-${category.id}`}
             className="text-2xl sm:text-3xl font-bold text-white tracking-tight"
           >
-            {category.name}
+            {headingText}
           </h2>
           <p className="mt-1.5 text-base text-slate-300">
             {category.description}

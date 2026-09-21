@@ -64,15 +64,9 @@ export const Hero: React.FC<HeroProps> = ({ categories = GPX_CATEGORIES }) => {
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        {/* Organization Tag */}
-        <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/90 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-medium mb-6">
-          <Compass className="w-4 h-4" />
-          <span>亞馬遜國家山岳協會｜第13章</span>
-        </div>
-
         {/* Single H1 Title for the site */}
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight sm:leading-tight">
-          第13章：GPX 教學匯整
+          登山 GPX 教學匯整
         </h1>
 
         {/* Subtitle */}
@@ -89,7 +83,7 @@ export const Hero: React.FC<HeroProps> = ({ categories = GPX_CATEGORIES }) => {
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4 text-xs sm:text-sm text-slate-300">
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900/80 border border-slate-800">
             <Map className="w-4 h-4 text-emerald-400" />
-            <span>4 大主流登山 APP 完整收錄</span>
+            <span>收錄 4 款登山 APP 教學</span>
           </div>
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-900/80 border border-slate-800">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />

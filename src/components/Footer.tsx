@@ -53,11 +53,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigateAdmin }) => {
             </button>
           </div>
         </div>
-
-        <div className="mt-8 pt-6 border-t border-slate-900 text-center text-xs text-slate-500 flex flex-col sm:flex-row justify-between items-center gap-2">
-          <span>© {new Date().getFullYear()} 亞馬遜國家山岳協會. 本站為純靜態公益導航教學資源整理頁。</span>
-          <span>所有商標與教學連結版權均屬原作者及各平台所有。</span>
-        </div>
       </div>
     </footer>
   );
