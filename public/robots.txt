@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chapter13.amazon-hike.com/sitemap.xml
+Sitemap: https://amazon-hike.com/chapter13/sitemap.xml
