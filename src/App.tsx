@@ -278,6 +278,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
+      <FaqAuthor />
       <Footer onNavigateAdmin={() => navigate('/admin')} />
     </div>
   );
