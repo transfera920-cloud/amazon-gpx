@@ -8,6 +8,7 @@ import { CategorySection } from './components/CategorySection';
 import { ResourceCard } from './components/ResourceCard';
 import { UsageTips } from './components/UsageTips';
 import { Footer } from './components/Footer';
+import { SummaryField, FaqAuthor } from './components/UpgradeSections';
 import { AdminPage } from './components/AdminPage';
 import { AdminLogin, ADMIN_AUTH_KEY } from './components/AdminLogin';
 
@@ -157,9 +158,10 @@ export default function App() {
       <main className="flex-grow">
         {/* Hero Section */}
         <Hero categories={activeCategories} />
+        <SummaryField />
 
         {/* Resource Container */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-6">
           {/* Quick Search & Type Filter Bar */}
           <div className="mb-10 rounded-xl bg-slate-900/90 border border-slate-800 p-4 sm:p-5 shadow-lg shadow-black/20">
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
@@ -244,7 +246,7 @@ export default function App() {
                   ))}
                 </div>
               ) : (
-                <div className="text-center py-16 px-4 rounded-xl bg-slate-900/40 border border-slate-800/60">
+                <div className="text-center py-8 px-4 rounded-xl bg-slate-900/40 border border-slate-800/60">
                   <p className="text-slate-300 text-base font-medium">
                     沒有找到符合「{searchQuery}」的教學項目
                   </p>
