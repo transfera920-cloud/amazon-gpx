@@ -15,6 +15,7 @@ export const SummaryField: React.FC=()=>(
 <div className="border border-slate-800 rounded-xl bg-slate-950/50 p-4"><h4 className="font-bold text-slate-100 mb-2">沒有一款適合所有人</h4><p className="text-sm text-slate-300 leading-relaxed">選 APP 看 GPX 匯入、離線地圖、航跡紀錄、座標顯示與熟悉程度。進階研究綠野遊蹤，初學從 Hikingbook 或健行筆記開始。</p></div>
 <div className="border border-slate-800 rounded-xl bg-slate-950/50 p-4"><h4 className="font-bold text-slate-100 mb-2">匯入不等於離線地圖</h4><p className="text-sm text-slate-300 leading-relaxed">新手最常卡在不知道如何匯入，或誤以為匯入 GPX 就下載了離線地圖。行前確認軌跡與地圖，飛航模式實測。</p></div>
 <div className="border border-slate-800 rounded-xl bg-slate-950/50 p-4"><h4 className="font-bold text-slate-100 mb-2">手機冷當備援</h4><p className="text-sm text-slate-300 leading-relaxed">準備電量、行動電源、保暖手機與電源，具備紙本地圖、指北針、地形判讀，必要時備用手機或獨立 GPS。冷當先移至溫暖處恢復再用。</p></div>
+<div className="border border-slate-800 rounded-xl bg-slate-950/50 p-4 mt-4"><h4 className="font-bold text-slate-100 mb-2">五分鐘快速開始</h4><p className="text-sm text-slate-300 leading-relaxed">1 下載 GPX 檔。2 確認格式與座標系統。3 匯入 APP。4 下載對應區域離線地圖。5 出發前飛航模式在家測試一次。比較：Hikingbook 一般登山、綠野遊蹤進階地圖、健行筆記新手、山林日誌 iOS 使用者，平台費用以官方最新資訊為準。</p></div>
 </div>
 </div>
 </section>);
